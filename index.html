@@ -1,37 +1,185 @@
-<html>
-<link rel="stylesheet" type="text/css" href="style.css">
-
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<title>Jonathan Freundlich</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jonathan Freundlich</title>
+  <meta name="keywords" content="Jonathan,Freundlich,Jonathan Freundlich,Astrophysics,Astro,Star formation,Filaments,Avishai Dekel,Francoise Combes,Dekel,Combes,Hebrew University,Racah Institute,Observatoire de Paris,Cusp-core,Carbozone,Veronika,Hawaii,Las Vegas,Rameswaram">
+  <meta name="description" content="Webpage of Jonathan Freundlich">
+  <meta name="author" content="Jonathan Freundlich">
+
+  <link rel="stylesheet" type="text/css" href="style.css">
+
+  <style>
+    /* --- Règles responsives préservant le bandeau et style.css --- */
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    /* Préservation de l'apparence du bandeau (#cf) et adaptation fluide */
+    #cf {
+      position: relative;
+      width: 100%;
+      max-width: 100%;
+    }
+
+    #cf img {
+      width: 100%;
+      height: auto;
+    }
+
+    /* Barre de navigation fidèle à style.css sur desktop, fluide sur mobile */
+    #navbar {
+      width: 100%;
+      max-width: 100%;
+    }
+
+    #navbar ul {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      list-style: none;
+    }
+
+    #navbar li {
+      white-space: nowrap;
+    }
+
+    /* Conteneur principal remplaçant <table frame="box"> et <blockquote> */
+    .main-box {
+      border: 1px solid #888;
+      padding: 36px 40px 44px;
+      margin-top: 8px;
+      width: 100%;
+    }
+
+    /* Mise en page 2 colonnes (Photo à gauche, Présentation à droite) */
+    .home-layout {
+      display: flex;
+      align-items: flex-start;
+      gap: 40px;
+    }
+
+    .home-photo {
+      flex: 0 0 37%;
+      max-width: 37%;
+    }
+
+    .home-photo img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .home-bio {
+      flex: 1 1 58%;
+      min-width: 0;
+    }
+
+    .home-bio p:first-child {
+      margin-top: 0;
+      text-align: justify;
+    }
+
+    .home-bio ul {
+      margin-top: 6px;
+      margin-bottom: 18px;
+      padding-left: 24px;
+    }
+
+    .home-bio li {
+      margin-bottom: 4px;
+    }
+
+    /* --- Adaptation Mobile & Tablette --- */
+    @media (max-width: 768px) {
+      body {
+        margin: 0;
+        padding: 0 8px;
+        width: 100%;
+      }
+
+      /* Le bandeau conserve sa superposition/transition en s'adaptant à la largeur */
+      #cf {
+        height: auto !important;
+        min-height: 90px;
+      }
+
+      #cf img.bottom {
+        position: relative !important;
+      }
+
+      #cf img.top {
+        position: absolute !important;
+        top: 0;
+        left: 0;
+      }
+
+      #navbar {
+        height: auto !important;
+      }
+
+      #navbar ul {
+        padding: 8px 10px !important;
+        gap: 6px 12px;
+        height: auto !important;
+      }
+
+      #navbar li:first-child {
+        width: 100%;
+        margin-bottom: 2px;
+      }
+
+      .main-box {
+        padding: 20px 16px;
+      }
+
+      .home-layout {
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      .home-photo {
+        flex: 1 1 100%;
+        max-width: 340px;
+        width: 100%;
+        margin: 0 auto;
+      }
+
+      .home-bio {
+        flex: 1 1 100%;
+        max-width: 100%;
+        width: 100%;
+      }
+
+      .home-bio p:first-child {
+        text-align: left;
+      }
+    }
+  </style>
+
+  <script>
+    (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+    (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+    m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+    })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+
+    ga('create', 'UA-87950720-1', 'auto');
+    ga('send', 'pageview');
+  </script>
 </head>
-
-<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=UTF-8">
-<META NAME="keywords" CONTENT="Jonathan,Freundlich,Jonathan
-Freundlich,Astrophysics,Astro,Star formation,Filaments,Avishai
-Dekel,Francoise Combes,Dekel,Combes,Hebrew University,Racah
-Institute,Observatoire de
-Paris,Cusp-core,Carbozone,Veronika,Hawaii,Las Vegas,Rameswaram">
-<META NAME="description" CONTENT="Webpage of Jonathan Freundlich">
-<META NAME="author" CONTENT="Jonathan Freundlich">
-
-<script>
-  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
-
-  ga('create', 'UA-87950720-1', 'auto');
-  ga('send', 'pageview');
-
-</script>
 
 <body>
 
 <!---- HEAD ----------------------------------------------------->
 
 <div id="cf" class="shadow">
-   <img class="bottom" src="images/samarkand2.jpg" />
-   <img class="top" src="images/samarkand1.jpg" />
+   <img class="bottom" src="images/samarkand2.jpg" alt="Samarkand" />
+   <img class="top" src="images/samarkand1.jpg" alt="Samarkand" />
 </div>
 
 <div id="navbar">
@@ -39,7 +187,7 @@ Paris,Cusp-core,Carbozone,Veronika,Hawaii,Las Vegas,Rameswaram">
            <li><a href="./index.html"
         style="text-decoration: none" class="nav"><font size="4"
         face="arial"><b>JONATHAN FREUNDLICH</b></font></a></li>
-	   <li><a href="./cv.html" style="text-decoration: none" class="nav"><font size="2" face="arial"><b>CV</b></font></a></li>
+           <li><a href="./cv.html" style="text-decoration: none" class="nav"><font size="2" face="arial"><b>CV</b></font></a></li>
            <li><a href="./research.html" style="text-decoration: none" class="nav"><font size="2" face="arial"><b>RESEARCH</b></font></a></li>
            <li><a href="./radio.html" style="text-decoration: none" class="nav"><font size="2" face="arial"><b>RADIO-ASTRONOMY</b></font></a></li>
            <li><a href="./publications.html" style="text-decoration: none" class="nav"><font size="2" face="arial"><b>PUBLICATIONS</b></font></a></li>
@@ -50,74 +198,41 @@ Paris,Cusp-core,Carbozone,Veronika,Hawaii,Las Vegas,Rameswaram">
 
 <!---- TEXT ----------------------------------------------------->
 
-<table frame="box" width=100%>
-<tr>
-<td>
-<blockquote>
+<div class="main-box">
+  <div class="home-layout">
+    <div class="home-photo">
+      <img src="images/photo_SKA.jpeg" alt="Jonathan Freundlich" />
+    </div>
 
-<font face="arial">
-<br/>
-<br/>
-<center>
-  <table  width=100%>
-    <tr valign="top">
-      <td width=37% >
-      <img src="images/photo_SKA.jpeg" width=100% />
-      </td>
-      <td width=5%>
-      </td>
-      <td>
-	<p align="justify">
-	Hello! I am an Associate Professor (<i>Maître de Conférences</i>) at the
-	<a href="https://astro.unistra.fr/"
-	style="text-decoration:none" class="type1"><b>Observatoire astronomique de Strasbourg</b></a>.
-	My research focuses on the formation and evolution of galaxies across
-	cosmic time, both from observational and theoretical perspectives. 
-	</p>
+    <div class="home-bio">
+      <p>
+        Hello! I am an Associate Professor (<i>Maître de Conférences</i>) at the
+        <a href="https://astro.unistra.fr/" style="text-decoration:none" class="type1"><b>Observatoire astronomique de Strasbourg</b></a>.
+        My research focuses on the formation and evolution of galaxies across
+        cosmic time, both from observational and theoretical perspectives.
+      </p>
 
-	<p>
-	<b>Main research interests:</b>
-	    <ul>
-    <li>Galaxy evolution</li>	  
-    <li>Dark matter haloes</li>
-    <li>Molecular gas in galaxies</li>  
-    <li>Star formation and its regulation</li>
-    <li>Alternatives to cold dark matter. </li>
-	    </ul>
-	</p>
-	    
-	
-	<p>
-	<b>Professional address:</b> Observatoire de Strasbourg, 11 rue de l'Universit&eacute;, 67000 Strasbourg, France. 
-	</p>
+      <p><b>Main research interests:</b></p>
+      <ul>
+        <li>Galaxy evolution</li>
+        <li>Dark matter haloes</li>
+        <li>Molecular gas in galaxies</li>
+        <li>Star formation and its regulation</li>
+        <li>Alternatives to cold dark matter.</li>
+      </ul>
 
-	<p>
-	<b>E-mail:</b> jonathan.freundlich at astro.unistra.fr
-	<br />
-	<br />
-	<br />
-	</p>
-      </td>
-    </tr>
-  </table>
-</center>
+      <p>
+        <b>Professional address:</b> Observatoire de Strasbourg, 11 rue de l'Universit&eacute;, 67000 Strasbourg, France.
+      </p>
 
-
-
-<center>
-</center>
-
-</font>
-
-</blockquote>
-</td>
-</tr>
-</table>
-
+      <p>
+        <b>E-mail:</b> jonathan.freundlich at astro.unistra.fr
+      </p>
+    </div>
+  </div>
+</div>
 
 <!---- FOOT ----------------------------------------------------->
 
-
-
-
-</body></html>
+</body>
+</html>

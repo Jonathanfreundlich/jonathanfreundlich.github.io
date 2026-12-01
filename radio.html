@@ -1,39 +1,261 @@
-<html>
-<link rel="stylesheet" type="text/css" href="style.css">
-
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<title>Jonathan Freundlich</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jonathan Freundlich</title>
+  <meta name="keywords" content="Jonathan,Freundlich,Jonathan Freundlich,Astrophysics,Astro,Star formation,Filaments,Avishai Dekel,Francoise Combes,Dekel,Combes,Hebrew University,Racah Institute,Observatoire de Paris,Cusp-core,Carbozone,Veronika,Hawaii,Las Vegas,Rameswaram">
+  <meta name="description" content="Webpage of Jonathan Freundlich">
+  <meta name="author" content="Jonathan Freundlich">
+
+  <link rel="stylesheet" type="text/css" href="style.css">
+
+  <style>
+    /* --- Règles responsives préservant le bandeau et style.css --- */
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    /* Préservation de l'apparence du bandeau (#cf) et adaptation fluide */
+    #cf {
+      position: relative;
+      width: 100%;
+      max-width: 100%;
+    }
+
+    #cf img {
+      width: 100%;
+      height: auto;
+    }
+
+    /* Barre de navigation fidèle à style.css sur desktop, fluide sur mobile */
+    #navbar {
+      width: 100%;
+      max-width: 100%;
+    }
+
+    #navbar ul {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      list-style: none;
+    }
+
+    #navbar li {
+      white-space: nowrap;
+    }
+
+    /* Conteneur principal remplaçant <table frame="box"> et <blockquote> */
+    .main-box {
+      border: 1px solid #888;
+      padding: 24px 40px;
+      margin-top: 8px;
+      width: 100%;
+    }
+
+    .main-box img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* Listes à puces carrées (remplace les <table> imbriqués) */
+    ul.square-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 16px;
+    }
+
+    ul.square-list li {
+      position: relative;
+      padding-left: 16px;
+      margin-bottom: 10px;
+      text-align: justify;
+    }
+
+    ul.square-list li::before {
+      content: "\25A0";
+      position: absolute;
+      left: 0;
+      top: 0;
+      font-size: 0.75em;
+    }
+
+    footer {
+      margin: 12px 0 24px;
+      text-align: left;
+    }
+
+    .section-banner-title {
+      margin: 16px 0;
+    }
+
+    .section-banner-title hr {
+      border: 0;
+      border-top: 1px solid #999;
+      margin: 6px 0;
+    }
+
+    .intro-text {
+      text-align: justify;
+    }
+
+    .figure-block {
+      margin: 20px 0;
+    }
+
+    .figure-caption {
+      font-size: 12px;
+      line-height: 1.45;
+      margin-top: 6px;
+      text-align: justify;
+    }
+
+    /* Préserve l'effet #cf2 tout en restant fluide */
+    #cf2 {
+      position: relative;
+      width: 100%;
+      max-width: 100%;
+      margin: 20px 0;
+    }
+
+    #cf2 img {
+      width: 100%;
+      height: auto;
+    }
+
+    .ska-section {
+      display: flex;
+      align-items: flex-start;
+      gap: 32px;
+      margin-bottom: 20px;
+    }
+
+    .ska-pubs {
+      flex: 1 1 52%;
+      min-width: 0;
+    }
+
+    .ska-media {
+      flex: 0 0 43%;
+      max-width: 43%;
+    }
+
+    hr.section-sep {
+      width: 90%;
+      border: 0;
+      border-top: 1px solid #bbb;
+      margin: 28px auto;
+    }
+
+    .tools-group {
+      margin-bottom: 20px;
+    }
+
+    /* --- Adaptation Mobile & Tablette --- */
+    @media (max-width: 768px) {
+      body {
+        margin: 0;
+        padding: 0 8px;
+        width: 100%;
+      }
+
+      /* Le bandeau conserve sa superposition/transition en s'adaptant à la largeur */
+      #cf {
+        height: auto !important;
+        min-height: 90px;
+      }
+
+      #cf img.bottom {
+        position: relative !important;
+      }
+
+      #cf img.top {
+        position: absolute !important;
+        top: 0;
+        left: 0;
+      }
+
+      #navbar {
+        height: auto !important;
+      }
+
+      #navbar ul {
+        padding: 8px 10px !important;
+        gap: 6px 12px;
+        height: auto !important;
+      }
+
+      #navbar li:first-child {
+        width: 100%;
+        margin-bottom: 2px;
+      }
+
+      .main-box {
+        padding: 16px 14px;
+      }
+
+      ul.square-list li {
+        text-align: left;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .intro-text,
+      .figure-caption {
+        text-align: left;
+      }
+
+      #cf2 {
+        height: auto !important;
+      }
+
+      #cf2 img.bottom {
+        position: relative !important;
+      }
+
+      #cf2 img.top {
+        position: absolute !important;
+        top: 0;
+        left: 0;
+      }
+
+      .ska-section {
+        flex-direction: column;
+        gap: 18px;
+      }
+
+      .ska-pubs,
+      .ska-media {
+        flex: 1 1 100%;
+        max-width: 100%;
+        width: 100%;
+      }
+    }
+  </style>
+
+  <script>
+    (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+    (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+    m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+    })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+
+    ga('create', 'UA-87950720-1', 'auto');
+    ga('send', 'pageview');
+  </script>
 </head>
-
-<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=UTF-8">
-<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=UTF-8">
-<META NAME="keywords" CONTENT="Jonathan,Freundlich,Jonathan
-Freundlich,Astrophysics,Astro,Star formation,Filaments,Avishai
-Dekel,Francoise Combes,Dekel,Combes,Hebrew University,Racah
-Institute,Observatoire de
-Paris,Cusp-core,Carbozone,Veronika,Hawaii,Las Vegas,Rameswaram">
-<META NAME="description" CONTENT="Webpage of Jonathan Freundlich">
-<META NAME="author" CONTENT="Jonathan Freundlich">
-
-
-<script>
-  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
-
-  ga('create', 'UA-87950720-1', 'auto');
-  ga('send', 'pageview');
-
-</script>
 
 <body>
 
 <!---- HEAD ----------------------------------------------------->
 
 <div id="cf" class="shadow">
-   <img class="bottom" src="images/wadi2.jpg" />
-   <img class="top" src="images/neguev.jpg" />
+   <img class="bottom" src="images/wadi2.jpg" alt="Wadi" />
+   <img class="top" src="images/neguev.jpg" alt="Neguev" />
 </div>
 
 <div id="navbar">
@@ -41,7 +263,7 @@ Paris,Cusp-core,Carbozone,Veronika,Hawaii,Las Vegas,Rameswaram">
            <li><a href="./index.html"
         style="text-decoration: none" class="nav"><font size="4"
         face="arial"><b>JONATHAN FREUNDLICH</b></font></a></li>
-	   <li><a href="./cv.html" style="text-decoration: none" class="nav"><font size="2" face="arial"><b>CV</b></font></a></li>
+           <li><a href="./cv.html" style="text-decoration: none" class="nav"><font size="2" face="arial"><b>CV</b></font></a></li>
            <li><a href="./research.html" style="text-decoration: none" class="nav"><font size="2" face="arial"><b>RESEARCH</b></font></a></li>
            <li><a href="./radio.html" style="text-decoration: none" class="nav"><font size="2" face="arial"><b>RADIO-ASTRONOMY</b></font></a></li>
            <li><a href="./publications.html" style="text-decoration: none" class="nav"><font size="2" face="arial"><b>PUBLICATIONS</b></font></a></li>
@@ -52,429 +274,160 @@ Paris,Cusp-core,Carbozone,Veronika,Hawaii,Las Vegas,Rameswaram">
 
 <!---- TEXT ----------------------------------------------------->
 
-<table frame="box" width=100%>
-<tr>
-<td>
-<blockquote>
+<div class="main-box">
 
-<center>
+  <div class="section-banner-title">
+    <hr />
+    <h1>30m, NOEMA, ALMA</h1>
+    <hr />
+  </div>
 
-<font face="arial">
-<br/>
+  <p class="intro-text">
+    To investigate star formation at different epochs and in different environments, I have been involved in various radio observational programs at
+    <a href="https://www.iram-institute.org/EN/30-meter-telescope.php" style="text-decoration:none" class="type1"><b>IRAM 30-meter telescope</b></a>,
+    <a href="http://www.iram-institute.org/EN/noema-project.php" style="text-decoration:none" class="type1"><b>IRAM Plateau de Bure/NOEMA interferometer</b></a>,
+    and
+    <a href="http://www.almaobservatory.org/" style="text-decoration:none" class="type1"><b>ESO Atacama Large Millimetre Array (ALMA)</b></a>.
+    In particular, the <a href="https://www.iram-institute.org/EN/content-page-279-7-158-240-279-0.html" style="text-decoration:none" class="type1"><b>PHIBSS</b></a> and <a href="http://www.iram.fr/~phibss2/Home.html" style="text-decoration:none" class="type1"><b>PHIBSS2</b></a> programs survey the molecular gas properties of typical star-forming galaxies at different epochs
+    through their carbon monoxyde (CO) emission lines.
+  </p>
 
+  <ul class="square-list">
+    <li>
+      <a href="https://www.iram-institute.org/EN/content-page-279-7-158-240-279-0.html" style="text-decoration:none" class="type1"><b>The PHIBSS large program</b></a> at IRAM Plateau de Bure interferometer (2010-2013) targeted 52 sources at z=1-2 and included 8 high-resolution follow-ups.
+      My contribution consisted in establishing a resolved Kennicutt-Schmidt relation at the peak epoch of star formation in
+      <a href="http://adsabs.harvard.edu/abs/2013A%26A...553A.130F" style="text-decoration:none" class="type1"><b>Freundlich et al. (2013)</b></a>
+      <a href="https://www.aanda.org/articles/aa/pdf/2013/05/aa20981-12.pdf" style="text-decoration:none" class="type1"><b>[PDF]</b></a>.
+      The PHIBSS data cubes can be found
+      <a href="http://www.iram.fr/ILPA/LP002/" style="text-decoration:none" class="type1"><b>here</b></a>.
+    </li>
+    <li>
+      <a href="http://www.iram.fr/~phibss2/Home.html" style="text-decoration:none" class="type1"><b>The PHIBSS2 legacy program</b></a> at IRAM NOEMA interferometer (2013-2017) targeted ~120 sources during the peak epoch of star formation (z=1-1.6), its building-up (z=2-3), and its winding-down (z=0.5-0.8).
+      The survey is presented
+      <a href="http://adsabs.harvard.edu/abs/2018arXiv181208180F" style="text-decoration:none" class="type1"><b>Freundlich et al. (2019)</b></a>
+      <a href="https://www.aanda.org/articles/aa/pdf/2019/02/aa32223-17.pdf" style="text-decoration:none" class="type1"><b>[PDF]</b></a>,
+      whose <b>full z&lt;1 data tables</b> can be found
+      <a href="./documents/Freundlich2019.dat" style="text-decoration:none" class="type1"><b>here</b></a> (ascii file). This catalog notably includes the positions and redshifts of the sources, their stellar masses, star formation rates, CO line widths and integrated fluxes, derived molecular gas masses, HST I-band morphology and size measurements as listed in the four tables of the article.
+      The <b>bulge/disc decomposition scheme</b> used
+      can be found on GitHub <a href="https://github.com/Jonathanfreundlich/PHIBSS2_BT" style="text-decoration:none" class="type1"><b>here</b></a>.
+      The PHIBSS2 data cubes can be found
+      <a href="http://www.iram.fr/~phibss2/Data_Release.html" style="text-decoration:none" class="type1"><b>here</b></a>.
+    </li>
+  </ul>
 
-<h1 align="left"><hr align="center"> 30m, NOEMA, ALMA <hr align="center"></h1> 
-
-<p align="justify">
-To investigate star formation at different epochs and in different environments, I have been involved in various radio observational programs at
-<a href="https://www.iram-institute.org/EN/30-meter-telescope.php" style="text-decoration:none" class="type1"><b>IRAM 30-meter telescope</b></a>,
-<a href="http://www.iram-institute.org/EN/noema-project.php" style="text-decoration:none" class="type1"><b>IRAM Plateau de Bure/NOEMA interferometer</b></a>,  
-and  
-<a href="http://www.almaobservatory.org/" style="text-decoration:none" class="type1"><b>ESO Atacama Large Millimetre Array (ALMA)</b></a>. 
-In particular, the <a    href="https://www.iram-institute.org/EN/content-page-279-7-158-240-279-0.html" style="text-decoration:none"
-    class="type1"><b>PHIBSS</b></a> and <a    href="http://www.iram.fr/~phibss2/Home.html" style="text-decoration:none"
-    class="type1"><b>PHIBSS2</b></a> programs survey the molecular gas properties of typical star-forming galaxies at different epochs 
-    through their carbon monoxyde (CO) emission lines. 
-</p>
-
-
-<table>
-<tr valign="top" class="spaceUnder">
-<td width=15px>&#9632; </td>
-<td valign="top">
-    <p align="justify">
-    <a    href="https://www.iram-institute.org/EN/content-page-279-7-158-240-279-0.html" style="text-decoration:none"
-    class="type1"><b>The PHIBSS large program</b></a> at IRAM Plateau de Bure interferometer (2010-2013) targeted 52 sources at z=1-2 and included 8 high-resolution follow-ups. 
-    My contribution consisted in establishing a resolved Kennicutt-Schmidt relation at the peak epoch of star formation in
-      <a href="http://adsabs.harvard.edu/abs/2013A%26A...553A.130F"  style="text-decoration:none" class="type1"><b>Freundlich et al. (2013)</b></a> 
-      <a href="https://www.aanda.org/articles/aa/pdf/2013/05/aa20981-12.pdf" style="text-decoration:none" class="type1"><b>[PDF]</b></a>.     
-    The PHIBSS data cubes can be found 
-    <a href="http://www.iram.fr/ILPA/LP002/"  style="text-decoration:none" class="type1"><b>here</b></a>.
+  <div class="figure-block">
+    <img src="./documents/PHIBSS_samples.png" title="The PHIBSS samples" alt="The PHIBSS samples" />
+    <p class="figure-caption">
+      The PHIBSS and PHIBSS2 samples in terms of their stellar mass and star formation rate (SFR), from <a href="http://adsabs.harvard.edu/abs/2018arXiv181208180F" style="text-decoration:none" class="type1">Freundlich et al. (2019)</a>.
+      The surveys probe the peak epoch of star formation (z=1-1.6), its building-up (z=2-3) and its winding-down (z=0.5-0.8).
+      A pdf version of the figure can be found
+      <a href="./documents/PHIBSS_samples.pdf" style="text-decoration:none" class="type1"><b>here</b></a>.
     </p>
-</td>
-</tr>  
-</table>
+  </div>
 
+  <div id="cf2" class="shaddow">
+    <img class="bottom" src="images/ALMA.jpg" alt="ALMA" />
+    <img class="top" src="images/NOEMA.jpg" alt="NOEMA" />
+  </div>
 
-<table>
-<tr valign="top" class="spaceUnder">
-<td width=15px>&#9632; </td>
-<td valign="top">
-    <p align="justify">
-    <a    href="http://www.iram.fr/~phibss2/Home.html" style="text-decoration:none"
-    class="type1"><b>The PHIBSS2 legacy program </b></a> at IRAM NOEMA interferometer (2013-2017) targeted ~120 sources during the peak epoch of star formation (z=1-1.6), its building-up (z=2-3), and its winding-down (z=0.5-0.8). 
-    The survey is presented 
-    <a href="http://adsabs.harvard.edu/abs/2018arXiv181208180F"  style="text-decoration:none" class="type1"><b>Freundlich et al. (2019)</b> </a>
-    <a href="https://www.aanda.org/articles/aa/pdf/2019/02/aa32223-17.pdf" style="text-decoration:none" class="type1"> <b>[PDF]</b></a>, 
-    whose <b>full z<1 data tables</b> can be found 
-    <a href="./documents/Freundlich2019.dat"  style="text-decoration:none" class="type1"><b>here</b></a> (ascii file). This catalog notably includes the positions and redshifts of the sources, their stellar masses, star formation rates, CO line widths and integrated fluxes, derived molecular gas masses, HST I-band morphology and size measurements as listed in the four tables of the article. 
-    The <b>bulge/disc decomposition scheme</b> used 
-    can be found on GitHub <a href="https://github.com/Jonathanfreundlich/PHIBSS2_BT"  style="text-decoration:none" class="type1"><b>here</b></a>. 
-    The PHIBSS2 data cubes can be found 
-    <a href="http://www.iram.fr/~phibss2/Data_Release.html"  style="text-decoration:none" class="type1"><b>here</b></a>.
-    </p>
-</td>
-</tr>  
-</table>
+  <div class="section-banner-title">
+    <hr />
+    <h1>SKA</h1>
+    <hr />
+  </div>
 
+  <p class="intro-text">
+    The <a href="https://www.skatelescope.org/" style="text-decoration:none" class="type1">
+    <b>Square Kilometer Array (SKA)</b></a> is expected to provide a more complete view of gas in galaxies at different epochs, observing both molecular gas at very high redshift and atomic gas up to the peak of star formation.
+    I am a member of the
+    <a href="https://astronomers.skatelescope.org/science-working-groups/spectral-line/" style="text-decoration:none" class="type1">
+    <b>Extragalactic Spectral Line science working group</b></a>, dedicated to emission line observations other than HI 21cm with the upcoming radio telescope, I participated in the second SKA Data Challenge to develop new source detection methods within the winning <a href="https://vm-weblerma.obspm.fr/minerva/ska-data-challenges/" style="text-decoration:none" class="type1">
+    <b>MINERVA team</b></a>, and I also contributed to the white book <a href="https://www.skao.int/en/science-users/aaskaii" style="text-decoration:none" class="type1"><b>Advancing Astrophysics with the SKA – II</b></a>.
+  </p>
 
-<img src="./documents/PHIBSS_samples.png" width=100% title="The PHIBSS samples" />
-<span style="font-size:12px"><p align="justify"> The PHIBSS and PHIBSS2 samples in terms of their stellar mass and star formation rate (SFR), from <a href="http://adsabs.harvard.edu/abs/2018arXiv181208180F"  style="text-decoration:none" class="type1">Freundlich et al. (2019)</a>. 
-The surveys probe the peak epoch of star formation (z=1-1.6), its building-up (z=2-3) and its winding-down (z=0.5-0.8). 
-A pdf version of the figure can be found 
-<a href="./documents/PHIBSS_samples.pdf"  style="text-decoration:none" class="type1"><b>here</b></a>.
-</p></span>
-  
+  <h4>Selected publications:</h4>
 
-<br />
-<div id="cf2" class="shaddow">
-  <img class="bottom" width=100% src="images/ALMA.jpg" />
-  <img class="top" width=100%  src="images/NOEMA.jpg" />
+  <div class="ska-section">
+    <div class="ska-pubs">
+      <ul class="square-list">
+        <li>
+          <a href="https://scixplorer.org/abs/2026aask.bookE.148L/abstract" style="text-decoration:none" class="type1">Lelli et al. (2026)</a>, <i>Testing Dark Matter Models and Modified Gravity Theories with Spatially Resolved HI Observations</i>, Advancing Astrophysics with the SKA – II
+          <a href="https://scixplorer.org/link_gateway/2026aask.bookE.148L/EPRINT_PDF" style="text-decoration:none" class="type1">[PDF]</a>.
+        </li>
+        <li>
+          <a href="https://scixplorer.org/abs/2026A%26A...707A.203C/abstract" style="text-decoration:none" class="type1">Cornu et al. (2026)</a>, <i>YOLO-CIANNA: Galaxy detection with deep learning in radio data: II. Winning the SKA SDC2 using a generalized 3D-YOLO network</i>
+          <a href="https://scixplorer.org/link_gateway/2026A%26A...707A.203C/PUB_PDF" style="text-decoration:none" class="type1">[PDF]</a>.
+        </li>
+        <li>
+          <a href="https://scixplorer.org/abs/2023MNRAS.523.1967H/abstract" style="text-decoration:none" class="type1">Hartley et al. (2023)</a>, <i>SKA Science Data Challenge 2: analysis and results</i>
+          <a href="https://scixplorer.org/abs/2023MNRAS.523.1967H/abstract" style="text-decoration:none" class="type1">[PDF]</a>.
+        </li>
+        <li>
+          SF2A 2018 conference proceedings, AS SKA/LOFAR: <a href="http://adsabs.harvard.edu/abs/2018sf2a.conf..289F" style="text-decoration:none" class="type1"><i>Probing gas reservoirs in galaxies throughout the history of the Universe</i></a>
+          <a href="http://sf2a.eu/proceedings/2018/2018sf2a.conf..0289f.pdf" style="text-decoration:none" class="type1">[PDF]</a>.
+        </li>
+      </ul>
+    </div>
+
+    <div class="ska-media">
+      <img src="images/research/SKA_data.png" alt="SKA data" />
+    </div>
+  </div>
+
+  <div class="figure-block">
+    <img src="./images/SKA_overview_note.jpg" title="SKA-Mid" alt="SKA-Mid" />
+  </div>
+
+  <hr class="section-sep" />
+
+  <h3>Useful tools for radio-astronomy</h3>
+
+  <div class="tools-group">
+    <ul class="square-list">
+      <li>NOEMA recently <a href="http://www.iram.fr/IRAMFR/PDB/project.html" style="text-decoration:none" class="type1"><b>scheduled</b></a> and <a href="http://www.iram.fr/IRAMFR/PDB/ongoing-last.html" style="text-decoration:none" class="type1"><b>ongoing</b></a> projects.</li>
+      <li>NOEMA <a href="https://oms.iram.fr/oms" style="text-decoration:none" class="type1"><b>proposal management system (PMS)</b></a>.</li>
+      <li>NOEMA data reduction <a href="https://www.iram.fr/IRAMFR/GILDAS/doc/html/pdbi-cookbook-html/pdbi-cookbook.html" style="text-decoration:none" class="type1"><b>cookbook</b></a>.</li>
+      <li>IRAM <a href="http://www.iram.fr/IRAMFR/GILDAS/gildasli5.html" style="text-decoration:none" class="type1"><b>GILDAS tutorials</b></a>.</li>
+      <li>IRAM <a href="https://www.iram-institute.org/EN/content-page-268-7-67-265-268-0.html" style="text-decoration:none" class="type1"><b>7th 30m summer school</b></a> tutorials.</li>
+      <li>IYAS <a href="http://www.iram.fr/~boissier/iyas/iyas.html" style="text-decoration:none" class="type1"><b>school on large ground-based 21st century radio instruments</b></a> tutorials.</li>
+    </ul>
+  </div>
+
+  <div class="tools-group">
+    <ul class="square-list">
+      <li>ALMA <a href="https://almascience.nrao.edu/about-alma/proposing/sensitivity-calculator" style="text-decoration:none" class="type1"><b>sensitivity calculator</b></a>.</li>
+      <li>ALMA <a href="https://asa.alma.cl/snoopi" style="text-decoration:none" class="type1"><b>project management system (SnooPI)</b></a>.</li>
+      <li>ALMA <a href="https://casaguides.nrao.edu/index.php/ALMAguides" style="text-decoration:none" class="type1"><b>casa guide</b></a>, including <a href="https://casaguides.nrao.edu/index.php?title=Guide_To_Simulating_ALMA_Data" style="text-decoration:none" class="type1"><b>simulation tools</b></a>.</li>
+      <li>IRAM <a href="http://www.iram.fr/IRAMFR/ARC/" style="text-decoration:none" class="type1"><b>ALMA Regional Center</b></a>.</li>
+      <li><a href="https://vm-weblerma.obspm.fr/af-anh/" style="text-decoration:none" class="type1"><b>Action Fédératrice ALMA/NOEMA/Herschel</b></a> de l'Observatoire de Paris.</li>
+    </ul>
+  </div>
+
+  <div class="tools-group">
+    <ul class="square-list">
+      <li><a href="https://vm-weblerma.obspm.fr/af-anh/" style="text-decoration:none" class="type1"><b>Action Fédératrice Radiotélescopes du XXIe siècle</b></a> de l'Observatoire de Paris.</li>
+      <li><a href="https://as-ska-lofar.fr/" style="text-decoration:none" class="type1"><b>Action Spécifique SKA-LOFAR</b></a> du CNRS.</li>
+      <li>Information on <a href="https://www.obs-nancay.fr/-LOFAR-.html" style="text-decoration:none" class="type1"><b>LOFAR</b></a> and <a href="https://nenufar.obs-nancay.fr/" style="text-decoration:none" class="type1"><b>NenuFAR</b></a>.</li>
+      <li>About the <a href="https://astronomers.skatelescope.org/the-ska-regional-centres/" style="text-decoration:none" class="type1"><b>SKA Regional Centers</b></a>.</li>
+    </ul>
+  </div>
+
+  <div class="tools-group">
+    <ul class="square-list">
+      <li>ALMA <a href="http://artemix.obspm.fr/" style="text-decoration:none" class="type1"><b>RemoTE MIning eXperiment (ARTEMIX)</b></a>.</li>
+      <li>Marc Huertas-Company's <a href="https://github.com/mhuertascompany/deeplearning4astronomy" style="text-decoration:none" class="type1"><b>deep learning tutorial</b></a>.</li>
+      <li><a href="https://vm-weblerma.obspm.fr/minerva/" style="text-decoration:none" class="type1"><b>MINERVA</b></a> - Machine Learning for Radioastronomy at Observatoire de Paris.</li>
+    </ul>
+  </div>
+
 </div>
-
-<br />
-
-
-<h1 align="left"><hr align="center"> SKA <hr align="center"></h1> 
-
-
-<p align="justify">
-The <a href="https://www.skatelescope.org/" style="text-decoration:none" class="type1">
-<b>Square Kilometer Array (SKA)</b></a> is expected to provide a more complete view of gas in galaxies at different epochs, observing both molecular gas at very high redshift and atomic gas up to the peak of star formation. 
-I am a member of the
-<a href="https://astronomers.skatelescope.org/science-working-groups/spectral-line/" style="text-decoration:none" class="type1">
-<b>Extragalactic Spectral Line science working group</b></a>, dedicated to emission line observations other than HI 21cm with the upcoming radio telescope, I participated in the second SKA Data Challenge to develop new source detection methods within the winning <a href="https://vm-weblerma.obspm.fr/minerva/ska-data-challenges/" style="text-decoration:none" class="type1">
-    <b>MINERVA team</b></a>, and I also contributed to the white book <a href="https://www.skao.int/en/science-users/aaskaii
-" style="text-decoration:none" class="type1"><b>Advancing Astrophysics with the SKA – II</b></a>. 
-</p>    
-
-
-<h4 align="left">Selected publications:</h4>
-
-  <table  width=100% style="margin-top:-15px;">
-    <tr valign="top">
-      <td>
-          
-          <table>
-          <tr valign="top" class="spaceUnder">
-          <td width=15px>&#9632; </td>
-          <td valign="top">
-           <p align="justify"> <a href="https://scixplorer.org/abs/2026aask.bookE.148L/abstract"
-               style="text-decoration:none" class="type1">Lelli et al. (2026)</a>, <i>Testing Dark Matter Models and Modified Gravity Theories with Spatially Resolved HI Observations</i>, Advancing Astrophysics with the SKA – II
-            <a href="https://scixplorer.org/link_gateway/2026aask.bookE.148L/EPRINT_PDF"
-            style="text-decoration:none" class="type1">[PDF]</a>. 
-          </p>
-          </td>
-          </tr>  
-          </table>
-
-          <table>
-          <tr valign="top" class="spaceUnder">
-          <td width=15px>&#9632; </td>
-          <td valign="top">
-           <p align="justify"> <a href="https://scixplorer.org/abs/2026A%26A...707A.203C/abstract"
-               style="text-decoration:none" class="type1">Cornu et al. (2026)</a>, <i>YOLO-CIANNA: Galaxy detection with deep learning in radio data: II. Winning the SKA SDC2 using a generalized 3D-YOLO network
-
-       </i>
-            <a href="https://scixplorer.org/link_gateway/2026A%26A...707A.203C/PUB_PDF"
-            style="text-decoration:none" class="type1">[PDF]</a>. 
-          </p>
-          </td>
-          </tr>  
-          </table>
-          
-   <table>
-   <tr valign="top" class="spaceUnder">
-   <td width=15px>&#9632; </td>
-   <td valign="top">
-    <p align="justify"> <a href="https://scixplorer.org/abs/2023MNRAS.523.1967H/abstract"
-        style="text-decoration:none" class="type1">Hartley et al. (2023)</a>, <i>SKA Science Data Challenge 2: analysis and results
-</i>
-     <a href="https://scixplorer.org/abs/2023MNRAS.523.1967H/abstract"
-     style="text-decoration:none" class="type1">[PDF]</a>. 
-   </p>
-   </td>
-   </tr>  
-   </table>
-   
-<table>
-<tr valign="top" class="spaceUnder">
-<td width=15px>&#9632; </td>
-<td valign="top">
- <p align="justify">
-  SF2A 2018 conference proceedings, AS SKA/LOFAR: <a href="http://adsabs.harvard.edu/abs/2018sf2a.conf..289F"
-  style="text-decoration:none" class="type1"><i>Probing gas reservoirs in galaxies throughout the history of the Universe</i></a> 
-  <a href="http://sf2a.eu/proceedings/2018/2018sf2a.conf..0289f.pdf"
-  style="text-decoration:none" class="type1">[PDF]</a>. 
-</p>
-</td>
-</tr>  
-</table>
-
-<td width=5%></td>
-<td width=43% align="justify">
-<img src="images/research/SKA_data.png"  width=100% />
-</td>
-
-  </tr>
-</table>
-<br />
-
-<img src="./images/SKA_overview_note.jpg" width=100% title="SKA-Mid" />
-<br />
-<br />
-
-
-<hr width="90%" align="center">
-  
-
-<h3>Useful tools for radio-astronomy</h3>
-
-<table width=100%>
-<tr valign="top" class="spaceUnder">
-<td width=15px>&#9632; </td>
-<td valign="top">
-<p align="justify">
-	NOEMA recently <a href="http://www.iram.fr/IRAMFR/PDB/project.html"  style="text-decoration:none" class="type1"><b>scheduled</b></a> and <a href="http://www.iram.fr/IRAMFR/PDB/ongoing-last.html"  style="text-decoration:none" class="type1"><b>ongoing</b></a> projects. 
-	</p>
-</td>
-</tr>  
-</table>
-
-
-<table width=100%>
-<tr valign="top" class="spaceUnder">
-<td width=15px>&#9632; </td>
-<td valign="top">
-	<p align="justify">
-	NOEMA <a href="https://oms.iram.fr/oms"  style="text-decoration:none" class="type1"><b>proposal management system (PMS)</b></a>. 
-	</p>
-</td>
-</tr>  
-</table>
-
-<table width=100%>
-<tr valign="top" class="spaceUnder">
-<td width=15px>&#9632; </td>
-<td valign="top">
-	<p align="justify">
-	NOEMA data reduction <a href="https://www.iram.fr/IRAMFR/GILDAS/doc/html/pdbi-cookbook-html/pdbi-cookbook.html"  style="text-decoration:none" class="type1"><b>cookbook</b></a>. 
-	</p>
-</td>
-</tr>  
-</table>
-
-<table width=100%>
-<tr valign="top" class="spaceUnder">
-<td width=15px>&#9632; </td>
-<td valign="top">
-	<p align="justify">
-	IRAM <a href="http://www.iram.fr/IRAMFR/GILDAS/gildasli5.html
-"  style="text-decoration:none" class="type1"><b>GILDAS tutorials</b></a>. 
-	</p>
-</td>
-</tr>  
-</table>
-
-<table width=100%>
-<tr valign="top" class="spaceUnder">
-<td width=15px>&#9632; </td>
-<td valign="top">
-	<p align="justify">
-	IRAM <a href="https://www.iram-institute.org/EN/content-page-268-7-67-265-268-0.html
-"  style="text-decoration:none" class="type1"><b>7th 30m summer school</b></a> tutorials. 
-	</p>
-</td>
-</tr>  
-</table>
-
-<table width=100%>
-<tr valign="top" class="spaceUnder">
-<td width=15px>&#9632; </td>
-<td valign="top">
-	<p align="justify">
-	IYAS <a href="http://www.iram.fr/~boissier/iyas/iyas.html
-"  style="text-decoration:none" class="type1"><b>school on large ground-based 21st century radio instruments</b></a> tutorials. 
-	</p>
-</td>
-</tr>  
-</table>
-
-<br />
-<hr color="white" width="90%" align="center">
-
-
-<table width=100%>
-<tr valign="top" class="spaceUnder">
-<td width=15px>&#9632; </td>
-<td valign="top">
-	<p align="justify">
-	ALMA <a href="https://almascience.nrao.edu/about-alma/proposing/sensitivity-calculator"  style="text-decoration:none" class="type1"><b>sensitivity calculator</b></a>. 
-	</p>
-</td>
-</tr>  
-</table>
-
-
-<table width=100%>
-<tr valign="top" class="spaceUnder">
-<td width=15px>&#9632; </td>
-<td valign="top">
-	<p align="justify">
-	ALMA <a href="https://asa.alma.cl/snoopi"  style="text-decoration:none" class="type1"><b>project management system (SnooPI)</b></a>. 
-	</p>
-</td>
-</tr>  
-</table>
-
-<table width=100%>
-<tr valign="top" class="spaceUnder">
-<td width=15px>&#9632; </td>
-<td valign="top">
-	<p align="justify">
-	ALMA <a href="https://casaguides.nrao.edu/index.php/ALMAguides"  style="text-decoration:none" class="type1"><b>casa guide</b></a>, 
-	including 
-	<a href="https://casaguides.nrao.edu/index.php?title=Guide_To_Simulating_ALMA_Data"  style="text-decoration:none" class="type1"><b>simulation tools</b></a>. 
-	</p>
-</td>
-</tr>  
-</table>
-
-<table width=100%>
-<tr valign="top" class="spaceUnder">
-<td width=15px>&#9632; </td>
-<td valign="top">
-	<p align="justify">
-	IRAM <a href="http://www.iram.fr/IRAMFR/ARC/"  style="text-decoration:none" class="type1"><b>ALMA Regional Center</b></a>. 
-	</p>
-</td>
-</tr>  
-</table>
-
-<table width=100%>
-<tr valign="top" class="spaceUnder">
-<td width=15px>&#9632; </td>
-<td valign="top">
-	<p align="justify">
-	<a href="https://vm-weblerma.obspm.fr/af-anh/"  style="text-decoration:none" class="type1"><b>Action Fédératrice ALMA/NOEMA/Herschel</b></a> de l'Observatoire de Paris. 
-	</p>
-</td>
-</tr>  
-</table>
-
-<br />
-<hr color="white" width="90%" align="center">
-
-
-
-<table width=100%>
-<tr valign="top" class="spaceUnder">
-<td width=15px>&#9632; </td>
-<td valign="top">
-	<p align="justify">
-	<a href="https://vm-weblerma.obspm.fr/af-anh/"  style="text-decoration:none" class="type1"><b>Action Fédératrice Radiotélescopes du XXIe siècle</b></a> de l'Observatoire de Paris. 
-	</p>
-</td>
-</tr>  
-</table>
-
-
-<table width=100%>
-<tr valign="top" class="spaceUnder">
-<td width=15px>&#9632; </td>
-<td valign="top">
-	<p align="justify">
-	<a href="https://as-ska-lofar.fr/"  style="text-decoration:none" class="type1"><b>Action Spécifique SKA-LOFAR</b></a> du CNRS. 
-	</p>
-</td>
-</tr>  
-</table>
-
-<table width=100%>
-<tr valign="top" class="spaceUnder">
-<td width=15px>&#9632; </td>
-<td valign="top">
-	<p align="justify">
-	Information on <a href="https://www.obs-nancay.fr/-LOFAR-.html"  style="text-decoration:none" class="type1"><b>LOFAR</b></a> 
-	and  
-	<a href="https://nenufar.obs-nancay.fr/"  style="text-decoration:none" class="type1"><b>NenuFAR</b></a>. 
-	</p>
-</td>
-</tr>  
-</table>
-
-<table width=100%>
-<tr valign="top" class="spaceUnder">
-<td width=15px>&#9632; </td>
-<td valign="top">
-	<p align="justify">
-	About the <a href="https://astronomers.skatelescope.org/the-ska-regional-centres/"  style="text-decoration:none" class="type1"><b>SKA Regional Centers</b></a>. 
-	</p>
-</td>
-</tr>  
-</table>
-
-<br />
-<hr color="white" width="90%" align="center">
-
-<table width=100%>
-<tr valign="top" class="spaceUnder">
-<td width=15px>&#9632; </td>
-<td valign="top">
-	<p align="justify">
-	ALMA <a href="http://artemix.obspm.fr/"  style="text-decoration:none" class="type1"><b>RemoTE MIning eXperiment (ARTEMIX)</b></a>. 
-	</p>
-</td>
-</tr>  
-</table>
-
-<table width=100%>
-<tr valign="top" class="spaceUnder">
-<td width=15px>&#9632; </td>
-<td valign="top">
-	<p align="justify">
-	Marc Huertas-Company's <a href="https://github.com/mhuertascompany/deeplearning4astronomy
-"  style="text-decoration:none" class="type1"><b>deep learning tutorial</b></a>. 
-	</p>
-</td>
-</tr>  
-</table>
-
-<table width=100%>
-<tr valign="top" class="spaceUnder">
-<td width=15px>&#9632; </td>
-<td valign="top">
-	<p align="justify">
-	<a href="https://vm-weblerma.obspm.fr/minerva/"  style="text-decoration:none" class="type1"><b>MINERVA</b></a> - Machine Learning for Radioastronomy at Observatoire de Paris. 
-	</p>
-</td>
-</tr>  
-</table>
-
-
-
-
-<hr color="white" width="90%" align="center">
-
-
-
-  
-  
-
-</blockquote>
-</td>
-</tr>
-</table>
- 
-
 
 <!---- FOOT ----------------------------------------------------->
 
-<p align="left" style="margin: 0px 0px 0px 0px">
-For more informations, contact me at
-<a href="mailto:jonathan.freundlich@mail.huji.ac.il"
-class="type1">jonathan.freundlich at astro.unistra.fr</a>
+<footer>
+  For more informations, contact me at
+  <a href="mailto:jonathan.freundlich@mail.huji.ac.il" class="type1">jonathan.freundlich at astro.unistra.fr</a>
+</footer>
 
-
-
-</body></html>
+</body>
+</html>

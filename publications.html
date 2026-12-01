@@ -1,52 +1,218 @@
-<html>
-<link rel="stylesheet" type="text/css" href="style.css">
-
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<title>Jonathan Freundlich</title>
-<meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <style>
-        /* Adds space between the list items */
-        li {
-            margin-bottom: 16px; 
-            line-height: 1.4;
-            text-align: justify;
-        }
-        /* Keeps the submitted entries in gray */
-        .gray-entry {
-            color: #999999; 
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jonathan Freundlich</title>
+  <meta name="keywords" content="Jonathan,Freundlich,Jonathan Freundlich,Astrophysics,Astro,Star formation,Filaments,Avishai Dekel,Francoise Combes,Dekel,Combes,Hebrew University,Racah Institute,Observatoire de Paris,Cusp-core,Carbozone,Veronika,Hawaii,Las Vegas,Rameswaram">
+  <meta name="description" content="Webpage of Jonathan Freundlich">
+  <meta name="author" content="Jonathan Freundlich">
+
+  <link rel="stylesheet" type="text/css" href="style.css">
+
+  <style>
+    /* --- Règles responsives préservant le bandeau et style.css --- */
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    /* Préservation de l'apparence du bandeau (#cf) et adaptation fluide */
+    #cf {
+      position: relative;
+      width: 100%;
+      max-width: 100%;
+    }
+
+    #cf img {
+      width: 100%;
+      height: auto;
+    }
+
+    /* Barre de navigation fidèle à style.css sur desktop, fluide sur mobile */
+    #navbar {
+      width: 100%;
+      max-width: 100%;
+    }
+
+    #navbar ul {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      list-style: none;
+    }
+
+    #navbar li {
+      white-space: nowrap;
+    }
+
+    /* Conteneur principal remplaçant <table frame="box"> et <blockquote> */
+    .main-box {
+      border: 1px solid #888;
+      padding: 24px 40px;
+      margin-top: 8px;
+      width: 100%;
+    }
+
+    .main-box img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* Listes à puces carrées (remplace les <table> imbriqués) */
+    ul.square-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 16px;
+    }
+
+    ul.square-list li {
+      position: relative;
+      padding-left: 16px;
+      margin-bottom: 10px;
+      text-align: justify;
+    }
+
+    ul.square-list li::before {
+      content: "\25A0";
+      position: absolute;
+      left: 0;
+      top: 0;
+      font-size: 0.75em;
+    }
+
+    footer {
+      margin: 12px 0 24px;
+      text-align: left;
+    }
+
+    .pub-intro {
+      text-align: justify;
+      margin-top: 12px;
+    }
+
+    .page-nav {
+      margin: 16px 0 24px;
+    }
+
+    .page-nav ul {
+      margin: 8px 0 0;
+      padding-left: 24px;
+    }
+
+    .page-nav li {
+      margin-bottom: 4px;
+      text-align: left;
+    }
+
+    .pub-list-ordered {
+      padding-left: 28px;
+    }
+
+    .pub-list-ordered li {
+      margin-bottom: 16px;
+      line-height: 1.45;
+      text-align: justify;
+      overflow-wrap: break-word;
+    }
+
+    .gray-entry {
+      color: #999999;
+    }
+
+    .main-box h2 {
+      text-align: center;
+      margin: 24px 0 18px;
+    }
+
+    .main-box hr {
+      border: 0;
+      border-top: 1px solid #bbb;
+      margin: 28px 0;
+    }
+
+    /* --- Adaptation Mobile & Tablette --- */
+    @media (max-width: 768px) {
+      body {
+        margin: 0;
+        padding: 0 8px;
+        width: 100%;
+      }
+
+      /* Le bandeau conserve sa superposition/transition en s'adaptant à la largeur */
+      #cf {
+        height: auto !important;
+        min-height: 90px;
+      }
+
+      #cf img.bottom {
+        position: relative !important;
+      }
+
+      #cf img.top {
+        position: absolute !important;
+        top: 0;
+        left: 0;
+      }
+
+      #navbar {
+        height: auto !important;
+      }
+
+      #navbar ul {
+        padding: 8px 10px !important;
+        gap: 6px 12px;
+        height: auto !important;
+      }
+
+      #navbar li:first-child {
+        width: 100%;
+        margin-bottom: 2px;
+      }
+
+      .main-box {
+        padding: 16px 14px;
+      }
+
+      ul.square-list li {
+        text-align: left;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .pub-intro,
+      .pub-list-ordered li {
+        text-align: left;
+      }
+
+      .pub-list-ordered {
+        padding-left: 22px;
+      }
+    }
+  </style>
+
+  <script>
+    (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+    (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+    m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+    })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+
+    ga('create', 'UA-87950720-1', 'auto');
+    ga('send', 'pageview');
+  </script>
 </head>
-
-<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=UTF-8">
-<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=UTF-8">
-<META NAME="keywords" CONTENT="Jonathan,Freundlich,Jonathan
-Freundlich,Astrophysics,Astro,Star formation,Filaments,Avishai
-Dekel,Francoise Combes,Dekel,Combes,Hebrew University,Racah
-Institute,Observatoire de
-Paris,Cusp-core,Carbozone,Veronika,Hawaii,Las Vegas,Rameswaram">
-<META NAME="description" CONTENT="Webpage of Jonathan Freundlich">
-<META NAME="author" CONTENT="Jonathan Freundlich">
-
-<script>
-  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
-
-  ga('create', 'UA-87950720-1', 'auto');
-  ga('send', 'pageview');
-
-</script>
 
 <body>
 
 <!---- HEAD ----------------------------------------------------->
 
 <div id="cf" class="shadow">
-   <img class="bottom" src="images/jerusalem.jpg" />
-   <img class="top" src="images/khiva1.jpg" />
+   <img class="bottom" src="images/jerusalem.jpg" alt="Jerusalem" />
+   <img class="top" src="images/khiva1.jpg" alt="Khiva" />
 </div>
 
 <div id="navbar">
@@ -54,7 +220,7 @@ Paris,Cusp-core,Carbozone,Veronika,Hawaii,Las Vegas,Rameswaram">
            <li><a href="./index.html"
         style="text-decoration: none" class="nav"><font size="4"
         face="arial"><b>JONATHAN FREUNDLICH</b></font></a></li>
-	   <li><a href="./cv.html" style="text-decoration: none" class="nav"><font size="2" face="arial"><b>CV</b></font></a></li>
+           <li><a href="./cv.html" style="text-decoration: none" class="nav"><font size="2" face="arial"><b>CV</b></font></a></li>
            <li><a href="./research.html" style="text-decoration: none" class="nav"><font size="2" face="arial"><b>RESEARCH</b></font></a></li>
            <li><a href="./radio.html" style="text-decoration: none" class="nav"><font size="2" face="arial"><b>RADIO-ASTRONOMY</b></font></a></li>
            <li><a href="./publications.html" style="text-decoration: none" class="nav"><font size="2" face="arial"><b>PUBLICATIONS</b></font></a></li>
@@ -65,36 +231,28 @@ Paris,Cusp-core,Carbozone,Veronika,Hawaii,Las Vegas,Rameswaram">
 
 <!---- TEXT ----------------------------------------------------->
 
-<table frame="box" width=100%>
-<tr>
-<td>
-<blockquote>
-<font face="arial">
+<div class="main-box">
 
-<p width=80% align="justify" style="margin: 40px 0px 0px 0px">
-My full list of research publications is available on  <a href="https://scixplorer.org/search?filter_database_fq_database=OR&filter_database_fq_database=database%3A%22astronomy%22&format=SHORT&fq=%7B%21type%3Daqp+v%3D%24fq_database%7D&fq_database=%28database%3A%22astronomy%22%29&q=author%3A%28%22freundlich%2C+j%22%29&sort=date+desc%2C+bibcode+desc&unprocessed_parameter=qform&unprocessed_parameter=adsobj_query&fromADS=True&ads_compat=1&p=1&d=astrophysics"  style="text-decoration:
-	none" class="type1"><b>SciX</b></a>. 
-Legend: first author and significant contributions, <span style="color: #999999;">collaborations</span>. Supervised students are underlined 
-</p>
-<br />
+  <p class="pub-intro">
+    My full list of research publications is available on <a href="https://scixplorer.org/search?filter_database_fq_database=OR&filter_database_fq_database=database%3A%22astronomy%22&format=SHORT&fq=%7B%21type%3Daqp+v%3D%24fq_database%7D&fq_database=%28database%3A%22astronomy%22%29&q=author%3A%28%22freundlich%2C+j%22%29&sort=date+desc%2C+bibcode+desc&unprocessed_parameter=qform&unprocessed_parameter=adsobj_query&fromADS=True&ads_compat=1&p=1&d=astrophysics" style="text-decoration: none" class="type1"><b>SciX</b></a>.
+    Legend: first author and significant contributions, <span style="color: #999999;">collaborations</span>. Supervised students are underlined
+  </p>
 
-<div class="page-nav">
-        <strong>Jump to:</strong>
-        <li style="margin-bottom: 0;"><a href="#journal">Journal articles</a></li>    
-        <li style="margin-bottom: 0;"><a href="#phd">PhD thesis</a></li>    
-        <li style="margin-bottom: 0;"><a href="#books">Book chapters</a></li>     
-        <li style="margin-bottom: 0;"><a href="#white-papers">Community white papers and roadmaps</a></li>  
-        <li style="margin-bottom: 0;"><a href="#proceedings">Conference proceedings</a></li>  
-    </div>
+  <div class="page-nav">
+    <strong>Jump to:</strong>
+    <ul>
+      <li><a href="#journal">Journal articles</a></li>
+      <li><a href="#phd">PhD thesis</a></li>
+      <li><a href="#books">Book chapters</a></li>
+      <li><a href="#white-papers">Community white papers and roadmaps</a></li>
+      <li><a href="#proceedings">Conference proceedings</a></li>
+    </ul>
+  </div>
 
-<br />
-<br />
-  
-<hr width="100%" align="center">
+  <hr />
 
-<h2 align="center" id="journal">Journal articles</h2>
-    
-    <ol reversed start="57">
+  <h2 id="journal">Journal articles</h2>
+  <ol class="pub-list-ordered" reversed start="57">
             <li>Ciocan, B. I., Bouché, N. F., Fensch, J., Krajnovic, D., <b>Freundlich, J.</b>, Desmond, H., Jeanneau, A., Famaey, B., soumise à Astronomy &amp; Astrophysics, MUSE-DARK IV. Comparing Dark Matter Densities to Star Formation Histories in 375 intermediate-z galaxies.</li>
             <li>Lelli, F., Blanchet, L., Combes, F., De Blok, E., Desmond, H., Diaferio, A., Famaey, B., <b>Freundlich, J.</b>, McGaugh, S. S., Milgrom, M., Mistele, T., Pawlowski, M. S., Asencio, E., Barker, W., Bílek, M., Brown, A. G. A., Candlish, G., Chae, K.-H., Christiansen, Ø., Di Cintio, P., Duey, F., Durakovic, A., Eijt, S. W. H., Ettori, S., Flanagan, E., Haghi, H., Harvey-Hawes, C., Hasani Zoonozi, A., Haubner, K., Hees, A., Hernandez, X., Hilker, M., Hua, Z., Huisjes, M., Júlio, M., Kanehisa, J., Kashfi, T., Lazutkina, A., Mieske, S., Migaszewski, C., Monari, G., Müller, O., <u><b>Nagesh, S.</b></u>, Nagy, R., Ostorero, L., Pflamm-Altenburg, J., Richtler, T., Samaras, N., Seraille, E., Splawska, S. L., Sutherland, W., Tian, Y., Varasteanu, A., Visser, P. M., Vokrouhlický, D. M. J., Woodard, R., Arnaboldi, M., Banik, I., Beccari, G., Benisty, D., Bienaymé, O., Boehm, C., Brown, K., Bruneton, J.-P., Budker, D., Bureau, M., Cadoni, M., Castellano, M., Chemin, L., Coccato, L., Corbelli, E., Deffayet, C., Deg, N., Desai, S., D’Eugenio, F., Eappen, R., Giribaldi, R., Giusti, A., Halle, A., Heisenberg, L., Ibata, R., Iorio, L., Jozsa, G. I. G., Khoury, J., Korsaga, M., Kroupa, P., Li, P., López Corredoira, M., Mateo, M., Mathur, H., Merlin, E., Mihos, J. C., Nesvorny, D., Nipoti, C., Oosterloo, T., Papadopoulos, P., Pittordis, C., Pizzuti, L., Ponomareva, A., Robin, A., Roshan, M., Saltas, I., Samurović, S., Sarkar, S., Scarpa, R., Schombert, J., Serra, P., Shankar, F., Sharma, G., Shepherd, P., Skordis, C., Sorgho, A., Spekkens, K., Starkman, N., Taibi, S., Thomas, G., Tozzi, P., van der Hulst, T., Verlinde, E., Wagner, J., Wickenbrock, A., Wu, X., Zhao, H., Zlosnik, T., submitted to Physics of the Dark Universe, The MOND research program: A white paper on status and prospects [Community white book; role: section coordinator, contributing author, and internal reviewer].</li>
             <li>Korsaga, M., <b>Freundlich, J.</b>, Famaey, B., Verdes-Montenegro, L., Sorgho, A., Baraggioni, F., Macciò, A. V., Kraljic, K., Chemin, L., Kamphuis, P., Amram, P., Epinat, B., Ianjamasimanana, R., Bureau, M., Dominiak, P., Namumba, B., Garrido, J., Sanchez-Expósito, S., submitted to A&amp;A, The galactic HI-to-halo mass relation from isolated galaxies to cosmological hydrodynamic simulations.</li>
@@ -153,37 +311,29 @@ Legend: first author and significant contributions, <span style="color: #999999;
             <li><b>Freundlich, J.</b>, Combes, F., Tacconi, L. J., Cooper, M. C., Genzel, R., Neri, R., Bolatto, A., Bournaud, F., Burkert, A., Cox, P., Davis, M., Förster Schreiber, N. M., Garcia-Burillo, S., Gracia-Carpio, J., Lutz, D., Naab, T., Newman, S., Sternberg, A., Weiner, B., 2013, A&amp;A, 553, 130, Towards a resolved Kennicutt-Schmidt law at high redshift.</li>
             <li>Dekel, A., Birnboim, Y., Engel, G., <b>Freundlich, J.</b>, Goerdt, T., Mumcuoglu, M., Neistein, E., Pichon, C., Teyssier, R., Zinger, E., 2009, Nature, 457, 451, Cold streams in early massive hot haloes as the main mode of galaxy formation .</li>
         </ol>
-    
 
-<br />
-<hr width="100%" align="center">
-<h2  align="center" id="phd">PhD thesis</h2>
+  <hr />
 
-<ol>
+  <h2 id="phd">PhD thesis</h2>
+  <ol class="pub-list-ordered">
         <li><a href="http://adsabs.harvard.edu/abs/2015PhDT.......106F"  style="text-decoration:none" class="type1"><b>Star formation across cosmic time and its influence on galactic dynamics</b></a> <a href="https://hal.archives-ouvertes.fr/tel-01276588v2/document" style="text-decoration:none" class="type1"> [PDF] </a>
             <b>Freundlich, J.</b>, Universit&eacute; Pierre et Marie Curie - Paris
               VI, 2015
         </li>
 </ol>
 
-<br />
+  <hr />
 
-<hr width="100%" align="center">
-
-<h2 align="center" id="books">Book chapters</h2>
-
-    <ol reversed start="2">
+  <h2 id="books">Book chapters</h2>
+  <ol class="pub-list-ordered" reversed start="2">
         <li>Famaey B. &amp; <b>Freundlich, J.</b>, Matière noire et (ou) gravitation modifiée : une approche historique et épistémologique, dans Connaître le cosmos : enjeux philosophiques et scientifiques, sous la direction de Simon Beyne &amp; Julien Bernard, Spartacus, 2025, ISBN : 978-2-36693-146-4 <a href="https://arxiv.org/pdf/2601.06592" style="text-decoration:none" class="type1">[PDF]</a> </li>
         <li>Merckel, C., Famaey, B., &amp; <b>Freundlich, J.</b>, Lumière et obscurité : de Sénèque à l’astronomie moderne, dans Les Sciences dans tous les sens, Alliage : Culture - Science - Technique, 2024, 84, hal-04754187. <a href="https://hal.science/hal-04754187v1/document" style="text-decoration:none" class="type1">[PDF]</a></li>
     </ol>
-    
-<br />
 
-<hr width="100%" align="center">
+  <hr />
 
-<h2 align="center" id="white-papers">Community white papers and strategic roadmaps</h2>
-
-    <ol reversed start="8">
+  <h2 id="white-papers">Community white papers and strategic roadmaps</h2>
+  <ol class="pub-list-ordered" reversed start="8">
         <li class="gray-entry">Zanella, A., Belli, S., Alcalde Pampliega, B., Aravena, M., Bendo, G., Bezanson, R., Carniani, S., Combes, F., Cox, P., De Graaf, A., Espada, D., Faisst, A. L., French, K. D., <b>Freundlich, J.</b>, Hamed, M., Ji, Z., Jones, G. C., Kansal, V., Kumar, A., Lapi, A., Langan, I., Maio, U., Moretti, A., Nguyen, D. D., Pandey-Pommier, M., Popping, G., Prajapati, P., Quintana-Lacaci, G., Rinaldi, P., Sahai, R., Spilker, J., Tacchella, S., Thater, S., Valentino, F., Vallini, L., van Loon, J., Veraldi, E., Williams, C. C., 2026, ALMA2040 White Paper, Probing cold gas and dust in quiescent galaxies across cosmic time.</li>
         <li class="gray-entry">Kaasinen, M., Kohandel, M., Rizzo, F., Bacchini, C., Zanella, A., Rowland, L., Querejeta, M., Stacey, H. R., Lapi, A., Maio, U., Butler, K., Jones, G., Wisnioski, E., Spilker, J., Vallini, L., Pallottini, A., Alcade Pampliega, B., Molina, J., Mancera Piña, P., Cadiou, C., Despali, G., Salvestrini, F., Lelli, F., Liu, D., Bradač, M., Caputi, K., Ginolfi, M., Messa, M., Lamperti, I., Neeleman, M., Vidal-García, A., Fensch, J., Fujimoto, S., Hodge, J. A., Popping, G., Thater, S., da Cunha, E., Boogaard, L. A., Aravena, M., Tsukui, T., Fisher, D., McGregor, J., Cox, P., <b>Freundlich, J.</b>, Pandey-Pommier, M., Pereira-Santaella, M., Amvrosiadis, A., Kansal, V., 2026, ALMA2040 White Paper Series, Resolving the assembly of disk galaxies from the epoch of reionisation to cosmic noon.</li>
         <li class="gray-entry">Butler, K., Spilker, J., Fujimoto, S., Bacchini, C., Carniani, S., Cox, P., Davies, R., Diaz-Santos, T., Espada, D., Faisst, A., <b>Freundlich, J.</b>, Lapi, A., Maio, U., Nguyen, D. D., Pallotini, A., Pandey-Pommier, M., Pensabene, A., Pereira-Santaella, M., Rybak, M., Salvestrini, F., Vallini, L., Zanella, A., 2026, ALMA2040 White Paper Series, ALMA2040 : The high-redshift circumgalactic medium. Imaging the fueling and feedback of galaxies in the early universe[cite: 7].</li>
@@ -193,14 +343,11 @@ Legend: first author and significant contributions, <span style="color: #999999;
         <li>Lelli, F., Marasco, A., Davis, T. A., Deg, N., <b>Freundlich, J.</b>, Jòzsa, G. I. G., Kamphuis, P., Mancera Piña, P. E., McGaugh, S. S., Sorgho, A., &amp; Spekkens, K., 2026, Testing dark matter models and modified gravity theories with spatially resolved H I observations, in Advancing Astrophysics with the SKA – II.</li>
         <li class="gray-entry">Ibata, R., Battaglia, G., Bellazzini, M., Clementini, G., Errani, R., Famaey, B., Garofalo, A., Hill, V., Martin, N., Mucciarelli, A., Monari, G., Posti, L., Skúladóttir, Á., Sollima, A., Siebert, A., Thomas, G., Malhan, K., <b>Freundlich, J.</b>, Arentsen, A., Yuan, Z., 2023, The Messenger, 190, 10, 4MOST Gaia RR Lyrae Survey (4GRoundS).</li>
     </ol>
-    
-    <br />
 
-    <hr width="100%" align="center">
+  <hr />
 
-    <h2 align="center" id="proceedings">Conference proceedings</h2>
-
-        <ol reversed start="18">
+  <h2 id="proceedings">Conference proceedings</h2>
+  <ol class="pub-list-ordered" reversed start="18">
             <li><b>Freundlich, J.</b>, Sharma, G., Thater, S., Das, M., Famaey, B., Freese, K., Korsaga, M., Lavalle, J., Ma, C. P., Mogotsi, M., Popescu, C., Rizzo, F., Sales, L. V., Sánchez-Conde, M. A., van de Ven, G., Zhao, H., Zocchi, A., 2026, Astronomy in Focus as presented at the IAU XXXII General Assembly, 2024, Proceedings of the IAU, 20, 32, 393, Measures of luminous and dark matter in galaxies across time.</li>
             <li class="gray-entry">Halle, A., El-Zant, A., <b>Freundlich, J.</b>, Combes, F., 2024, SF2A Proceedings, 129-131, Galactic discs embedded in fuzzy dark matter haloes.</li>
             <li><u><b>François, T.</b></u>, Boily, C., <b>Freundlich, J.</b>, 2023, SF2A Proceedings, 499-500, Jacobi captures: a first step in the formation of off-centered massive black hole binaries in dwarf galaxies.</li>
@@ -221,24 +368,14 @@ Legend: first author and significant contributions, <span style="color: #999999;
             <li><b>Freundlich, J.</b>, Combes, F., Tacconi, L. J., Cooper, M. C., Genzel, R., Neri, R., 2013, SF2A Proceedings, 343-346, Star formation efficiency at high z and subgalactic scales. <a href="http://sf2a.eu/semaine-sf2a/2013/proceedings/2013sf2a.conf..0343F.pdf" style="text-decoration:none" class="type1"> [PDF] </a></li>
         </ol>
 
-
-
-
-
-</font>
-</blockquote>
-</td>
-</tr>
-</table>
-
+</div>
 
 <!---- FOOT ----------------------------------------------------->
 
-<p align="left" style="margin: 0px 0px 0px 0px">
-For more informations, contact me at
-<a href="mailto:jonathan.freundlich@mail.huji.ac.il"
-class="type1">jonathan.freundlich at astro.unistra.fr</a>
+<footer>
+  For more informations, contact me at
+  <a href="mailto:jonathan.freundlich@mail.huji.ac.il" class="type1">jonathan.freundlich at astro.unistra.fr</a>
+</footer>
 
-
-
-</body></html>
+</body>
+</html>
